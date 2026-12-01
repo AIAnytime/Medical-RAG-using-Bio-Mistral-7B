@@ -51,4 +51,12 @@ Install [Microsoft Visual C++](https://code.visualstudio.com/docs/cpp/config-msv
    ![image](https://github.com/user-attachments/assets/5ec90875-be78-4bc9-9acf-09859235e313)    
 #### Sample Outputs
 ![image](https://github.com/user-attachments/assets/94282267-ebf0-46eb-b587-996e886e6cb7)   
-![image](https://github.com/user-attachments/assets/37aa70b3-1b6d-49b3-a050-d6d5aef882ee)   
+![image](https://github.com/user-attachments/assets/37aa70b3-1b6d-49b3-a050-d6d5aef882ee)
+
+---
+
+## About AI Anytime
+
+This project is by [AI Anytime](https://aianytime.net). Tutorials are on [YouTube](https://www.youtube.com/@AIAnytime).
+
+Related reading: [Is RAG still relevant?](https://aianytime.net/blog/rag-is-not-dead)
